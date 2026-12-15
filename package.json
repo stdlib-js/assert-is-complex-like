@@ -39,7 +39,7 @@
   "dependencies": {
     "@stdlib/complex-float32-ctor": "^0.1.1",
     "@stdlib/complex-float64-ctor": "^0.1.2",
-    "@stdlib/types": "^0.5.1"
+    "@stdlib/types": "^0.6.0"
   },
   "devDependencies": {
     "@stdlib/assert-is-boolean": "^0.2.3",
